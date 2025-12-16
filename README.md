@@ -163,9 +163,9 @@ MiniPython/
 
 ## 7. Auteurs et contributeurs
 
-- **Rayane Ammar Boudjelal** — Étudiant en 4ᵉ année Ingénieur Informatique (Génie Logiciel)
-- **Aya Arabane** — Étudiante en 4ᵉ année Ingénieur Informatique (Génie Logiciel)
-- **Sarah Belmahi** — Étudiante en 4ᵉ année Ingénieur Informatique (Génie Logiciel)
+- **yassamine bouchamme** — Étudiant en 4ᵉ année Ingénieur Informatique (Génie Logiciel)
+- **bouzianne zeynebe** — Étudiante en 4ᵉ année Ingénieur Informatique (Génie Logiciel)
+
 
 Université Abou Bekr Belkaid – Tlemcen
 
