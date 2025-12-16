@@ -1,0 +1,5 @@
+digraph tree {
+    "root";
+    "Tree(Token('RULE', 'start'), [('decl', ['x', 'y'], 'int'), ('assign', 'y', ('add', ('variable', 'x', 'x'), ('number', 2, 't0'), 't1'), ('number', 2, 't0')), ('print', ('variable', 'y', 'y'))])";
+    "root" -> "Tree(Token('RULE', 'start'), [('decl', ['x', 'y'], 'int'), ('assign', 'y', ('add', ('variable', 'x', 'x'), ('number', 2, 't0'), 't1'), ('number', 2, 't0')), ('print', ('variable', 'y', 'y'))])";
+}

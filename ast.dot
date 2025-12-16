@@ -1,0 +1,31 @@
+digraph tree {
+    "Program";
+    "Decl";
+    "Var: x (type=int)";
+    "Var: y (type=int)";
+    "Assign";
+    "Var: x";
+    "Expr";
+    "Const: 5";
+    "Assign";
+    "Var: y";
+    "Expr: +";
+    "Var: x";
+    "Const: 2";
+    "Print";
+    "Var: y";
+    "Program" -> "Decl";
+    "Program" -> "Assign";
+    "Program" -> "Assign";
+    "Program" -> "Print";
+    "Decl" -> "Var: x (type=int)";
+    "Decl" -> "Var: y (type=int)";
+    "Assign" -> "Var: x";
+    "Assign" -> "Expr";
+    "Expr" -> "Const: 5";
+    "Assign" -> "Var: y";
+    "Assign" -> "Expr: +";
+    "Expr: +" -> "Var: x";
+    "Expr: +" -> "Const: 2";
+    "Print" -> "Var: y";
+}

@@ -1,0 +1,5 @@
+digraph tree {
+    "Program";
+    "Tree(Token('RULE', 'start'), [('decl(L-attribué)', ['x'], 'int'), ('assign(S-attribué)', 'x', 0, 't0'), ('while', ('condition', '<', ('variable(S-attribué)', 'x', 'x'), ('number(S-attribué)', 3, 't1'), 't2'), [('print(S-attribué)', ('variable(S-attribué)', 'x', 'x'))])])";
+    "Program" -> "Tree(Token('RULE', 'start'), [('decl(L-attribué)', ['x'], 'int'), ('assign(S-attribué)', 'x', 0, 't0'), ('while', ('condition', '<', ('variable(S-attribué)', 'x', 'x'), ('number(S-attribué)', 3, 't1'), 't2'), [('print(S-attribué)', ('variable(S-attribué)', 'x', 'x'))])])";
+}
